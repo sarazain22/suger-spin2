@@ -1,0 +1,108 @@
+/* Global resets */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffd9e6; /* light pink */
+    color: #330066; /* dark purple text */
+    line-height: 1.4;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+header .tagline {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #330066;
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.menu {
+    margin-bottom: 40px;
+}
+
+.menu h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.menu .price {
+    font-weight: bold;
+}
+
+.special {
+    text-align: center;
+    background-color: #f2c1e8;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.special h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.images {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.donut-img {
+    width: 200px;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #330066;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
